@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Kayip-Yol Banner](gorsel-arsiv/banner.png)
 
 ## Kayıp-Yol: Kafkasya'nın Kadim Hafızası ve Acar-Musa Bağlantısı
